@@ -1,17 +1,47 @@
-# flutter_taxi_fare_app
+# 🚕 Taxi Fare Calculator (`flutter_taxi_fare_app`)
 
-A new Flutter project.
+แอปพลิเคชันคำนวณค่าโดยสารแท็กซี่ พัฒนาด้วย **Flutter** สำหรับคำนวณค่าโดยสารจากระยะทาง (กิโลเมตร) และเวลารถติด (นาที) พร้อมหน้าจอ Splash Screen และแสดงผลค่าโดยสารแบบเข้าใจง่าย
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📱 ตัวอย่างหน้าจอ (Screenshots)
 
-A few resources to get you started if this is your first Flutter project:
+| หน้าเริ่มต้น (Splash Screen) | หน้าคำนวณค่าโดยสาร | ตัวอย่างผลลัพธ์การคำนวณ | แจ้งเตือนเมื่อกรอกไม่ครบ |
+| :---: | :---: | :---: | :---: |
+| <img width="200" alt="localhost_62762_" src="https://github.com/user-attachments/assets/c976df91-2294-4136-a2af-461d383ee822" /> | <img width="200" alt="localhost_62762_(iPhone 16 Pro Max)" src="https://github.com/user-attachments/assets/bd42bfa2-4bf2-4f2a-adff-996676db7d92" /> | <img width="200" alt="localhost_62762_(iPhone 16 Pro Max) (1)" src="https://github.com/user-attachments/assets/7745c373-5cde-4820-88b5-f50d560c3d59" /> |  <img width="200" alt="localhost_62762_(iPhone 16 Pro Max) (2)" src="https://github.com/user-attachments/assets/3ab6f23f-3818-46ca-85aa-d3e0b9861f8e" /> |
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+
+
+
+## ✨ ฟีเจอร์หลัก (Features)
+
+- **Splash Screen:** แสดงโลโก้แอป ชื่อแอป ตัวโหลด (`CircularProgressIndicator`) และเปลี่ยนเข้าสู่หน้าหลักอัตโนมัติใน 3 วินาที
+- **คำนวณค่าโดยสารแท็กซี่:** รองรับการกรอกระยะทาง (กิโลเมตร) และเวลารถติด (นาที) ทั้งจำนวนเต็มและทศนิยม
+- **ตรวจสอบข้อมูล (Validation):** แจ้งเตือนด้วย `SnackBar` ด้านล่างหน้าจอเมื่อผู้ใช้ยังไม่กรอกข้อมูลหรือกรอกค่าไม่ถูกต้อง
+- **รีเซ็ตข้อมูลได้ทันที:** ปุ่ม **ยกเลิก** สำหรับล้างช่องกรอกทั้งหมดและรีเซ็ตผลลัพธ์กลับเป็น `0.00`
+- **รองรับภาษาไทยสวยงาม:** ใช้ฟอนต์ **Kanit** ทั้งแอปผ่าน `google_fonts`
+
+---
+
+## 💰 อัตราค่าโดยสารที่ใช้คำนวณ
+
+| รายการ | อัตราค่าโดยสาร |
+| :--- | :--- |
+| กิโลเมตรที่ 0 – 1 (เริ่มต้น) | **35.00** บาท |
+| กิโลเมตรที่ 1 – 10 | กม. ละ **6.50** บาท |
+| กิโลเมตรที่ 10 – 20 | กม. ละ **7.00** บาท |
+| กิโลเมตรที่ 20 – 40 | กม. ละ **8.00** บาท |
+| กิโลเมตรที่ 40 – 60 | กม. ละ **8.50** บาท |
+| กิโลเมตรที่ 60 – 80 | กม. ละ **9.00** บาท |
+| เกิน 80 กิโลเมตรขึ้นไป | กม. ละ **10.50** บาท |
+| เวลารถติด | นาทีละ **3.00** บาท |
+
+---
+
+## 👨‍💻 ผู้พัฒนา (Author)
+
+- **รหัสนักศึกษา:** 6952D10014
+- **ชื่อ-นามสกุล:** นาย ณัฐวุฒิ พิทักษ์จินดาพร
