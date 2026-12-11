@@ -35,7 +35,7 @@ class _TaxiFareUiState extends State<TaxiFareUi> {
           ),
           backgroundColor: const Color(0xFFF44336), // สีแดงแจ้งเตือน
           behavior: SnackBarBehavior.floating, // ลอยเหนือขอบล่างเล็กน้อย
-          duration: const Duration(seconds: 2), // แสดง 2 วินาทีแล้วหายไปเอง
+          duration: const Duration(seconds: 3), // แสดง 2 วินาทีแล้วหายไปเอง
         ),
       );
   }
