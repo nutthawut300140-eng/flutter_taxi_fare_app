@@ -79,7 +79,7 @@ class _SplashScreenUiState extends State<SplashScreenUi> {
               const Padding(
                 padding: EdgeInsets.only(bottom: 20),
                 child: Text(
-                  'พัฒนาโดย\n6952D10014 นาย ณัฐวุฒิ พิทักษ์จินดาพร',
+                  'พัฒนาโดย\nS6952D10014 นาย ณัฐวุฒิ พิทักษ์จินดาพร',
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     color: Color(0xFF8D7A65),
