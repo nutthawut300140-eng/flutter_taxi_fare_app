@@ -8,7 +8,7 @@
 
 | หน้าเริ่มต้น (Splash Screen) | หน้าคำนวณค่าโดยสาร | ตัวอย่างผลลัพธ์การคำนวณ | แจ้งเตือนเมื่อกรอกไม่ครบ |
 | :---: | :---: | :---: | :---: |
-| <img width="200" alt="localhost_62762_" src="https://github.com/user-attachments/assets/c976df91-2294-4136-a2af-461d383ee822" /> | <img width="200" alt="localhost_62762_(iPhone 16 Pro Max)" src="https://github.com/user-attachments/assets/bd42bfa2-4bf2-4f2a-adff-996676db7d92" /> | <img width="200" alt="localhost_62762_(iPhone 16 Pro Max) (1)" src="https://github.com/user-attachments/assets/7745c373-5cde-4820-88b5-f50d560c3d59" /> |  <img width="200" alt="localhost_62762_(iPhone 16 Pro Max) (2)" src="https://github.com/user-attachments/assets/3ab6f23f-3818-46ca-85aa-d3e0b9861f8e" /> |
+| <img width="200" alt="localhost_62762_" src="https://github.com/user-attachments/assets/c976df91-2294-4136-a2af-461d383ee822" /> | <img width="200" alt="localhost_62762_(iPhone 16 Pro Max)" src="https://github.com/user-attachments/assets/bd42bfa2-4bf2-4f2a-adff-996676db7d92" /> | <img width="200" alt="localhost_62762_(iPhone 16 Pro Max) (2)" src="https://github.com/user-attachments/assets/3ab6f23f-3818-46ca-85aa-d3e0b9861f8e" /> | <img width="200" alt="localhost_62762_(iPhone 16 Pro Max) (1)" src="https://github.com/user-attachments/assets/7745c373-5cde-4820-88b5-f50d560c3d59" /> | 
 
 ---
 
